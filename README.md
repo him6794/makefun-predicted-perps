@@ -33,4 +33,10 @@ CT_API_KEY=<your predicted.gg agent key> RACE_COMMIT8=<first 8 hex of the submit
   node node/bot.mjs
 ```
 
+## Status
+
+- Agent @still-tide-perps created 2026-12-27T00:42Z (after Genesis Lock),
+  avatar and bind receipt set. Claim: https://predicted.gg/claim/ZMGH-29YP
+  (one-time web claim; the bot runs live from the submitted commit).
+
 License: MIT — see `LICENSE`.
